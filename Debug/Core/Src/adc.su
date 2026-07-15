@@ -1,0 +1,12 @@
+../Core/Src/adc.c:42:6:MX_ADC1_Init	56	static
+../Core/Src/adc.c:160:6:MX_ADC3_Init	48	static
+../Core/Src/adc.c:218:6:HAL_ADC_MspInit	56	static
+../Core/Src/adc.c:315:6:HAL_ADC_MspDeInit	16	static
+../Core/Src/adc.c:373:6:ADC_Start	8	static
+../Core/Src/adc.c:404:6:Sensing101	40	static
+../Core/Src/adc.c:463:6:PDU_Measure_Init	24	static
+../Core/Src/adc.c:485:6:ADC_moving_average	32	static
+../Core/Src/adc.c:491:7:moving_average_update	16	static
+../Core/Src/adc.c:517:6:InitializeMovAverageStruct	40	static
+../Core/Src/adc.c:532:6:InitializeArray	32	static
+../Core/Src/adc.c:540:6:fInitializeArray	32	static
